@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<head>
+    <title>Tercera Pagina </title>
+    <meta charset="UTF-8">
+</head>
+
+<body>
+    En esta pagina aprenderemos a crear tablas,formularios, explicaciones de los diferentes DOCTYPE Html, Iframe, < div > y < span >
+    <br><h1>Tablas</h1>
+    Procedemos ahora a realizar una tabla parte por parte para poder asi ir aprendiendo a como realizar una tabla.
+    Para comenzar a poder realizar una tabla debemos poner < table border="(al numero que usted quiera)" >, para poder asi crear el tamaño de la tabla que queramos, tras crear el tamaño de la tabla pondremos el comando < caption > para poder tener un titulo dentro de nuestra pagina web y  posteriormente ponemos < th > para poder agregarle uno o varios Sub-titulos a las tablas. 
+    <br><table border="3">
+        <caption>Aprendiza de realizacion de Tablas</caption>
+        
+        <tr>
+            <th>VideoJuegos</th>
+            <th>Comics</th>
+            <th>Música</th>
+        </tr>
+        
+    </table>
+    <br>Tras esto pasaremos agregarle contenido a nuestra tabal a partir del comando < td >, quedandose algo asi:
+    <br><table border="3">
+         <caption>Aprendiza de realizacion de Tablas</caption>
+
+        <tr>
+            <th>VideoJuegos</th>
+            <th>Comics</th>
+            <th>Música</th>
+        </tr>
+
+        <tr>
+            <td>Marvel Spiderman</td>
+            <td>Capitan America</td>
+            <td>Slipknot</td>
+        </tr>
+
+        <tr>
+            <td>Red dead Redemption 2</td>
+            <td>Batman</td>
+            <td>Linkin Park</td>
+        </tr>
+
+        <tr>
+            <td>Dead Island 2</td>
+            <td>Spiderman</td>
+            <td>AC/DC</td>
+        </tr>
+        
+    </table>
+    <br>(opcional) aqui podemos combinar celdad si hace falta o se quiere realizar esta función a partir del comando < td colspan="(agrega el numero de casillas que quieras combinar)"  >, por ejemplo:
+    <br><table border="4">
+         <caption>Aprendiza de realizacion de Tablas</caption>
+
+
+        <tr>
+            <th>VideoJuegos</th>
+            <th>Comics</th>
+            <th>Música</th>
+        </tr>
+
+        <tr>
+            <td>Marvel Spiderman</td>
+            <td>Capitan America</td>
+            <td rowspan="4">Slipknot</td>
+        </tr>
+
+        <tr>
+            <td>Red dead Redemption 2</td>
+            <td>Batman</td>
+            <td rowspan="4">Linkin Park</td>
+        </tr>
+
+        <tr>
+            <td>Dead Island 2</td>
+            <td>Spiderman</td>
+            <td rowspan="4"">AC/DC</td>
+        </tr>
+        
+    </table>
+    <!--Esto es un comentario de Prueba para poder ver como se realiza un comentario-->
+
+    <!--Ahora podemos observar lo que vean dentro del codigo que estamos realizando comentarios¡-->
+    <br><br><h1>Formularios</h1>
+    <br>Lo siguiente que vamos a aprender es a como realizar formularios, de los cuales pueden ser los siguientes tipos:
+    <br><h2>Formularios Simples:</h2>
+    Son Formularios como dice su nombre que son simple y sirve para introducir datos simple que quieras introducir
+    <form action="registrardatos.php" method="post"> 
+    Introduce tu nombre: 
+    <br><input type="text" name="nombre" size="20"> 
+    <br>
+    Introduce edad: 
+   <br> <input type="text" name="edad" size="3"> 
+   <br> <input type="submit" value="enviar"> 
+    </form>  
+    <br>Ahora realizamos formularios que van a poder usar botones
+    <form action="registrardatos.php" method="post"> 
+    <h2>Resultado:</h2> 
+
+
+    <input type="button" name="boton0" value=" 0 "> 
+    <input type="button" name="boton1" value=" 1 "> 
+    <input type="button" name="boton2" value=" 2 "> 
+    <input type="button" name="boton3" value=" 3 "> 
+
+    <br> 
+    <input type="button" name="boton4" value=" 4 "> 
+    <input type="button" name="boton5" value=" 5 "> 
+    <input type="button" name="boton6" value=" 6 "> 
+
+    <br> 
+    <input type="button" name="boton7" value=" 7 "> 
+    <input type="button" name="boton8" value=" 8 "> 
+    <input type="button" name="boton9" value=" 9 "> 
+
+    <br>
+    <input type="button" name="botonmas" value=" + ">
+    <input type="button" name="botonmenos" value=" - ">
+    <input type="button" name="botonmul" value=" * "> 
+    <input type="button" name="botondiv" value=" / "> 
+    <br>
+    <input type="button" name="botonigual" value=" = "> 
+
+    </form>
+    <br>Ahora estaremos haciendo formularios donde podamos subir archivos como puede ser fotos:
+    <br><form action="registrardatos.php" method="post" enctype="multipart/form-data">
+        Introducir tu Nombre:
+        <input type="text" name="nombre" size="30">
+        <br>Selecciona una foto:
+        <input type="file" name="foto">
+        <br><input type="submit" value="Enviar">
+    </form>
+    <br><br>Ahora vamos aprender a realizar un formulario completo, para esto debemos introducir el comando < fieldset > para poder asi agrupar varios campos dentro de un mismo recuadrado
+    <br> luego usamos el comando < legend > para poder agregar la informacion requerida, siendo un ejemplo lo siguiente:
+    <form>
+        <fieldset name="Info_personal">
+            <legend>informacion Personal</legend>
+            
+            <label for="name">Nombre: </label>
+            <input type="text" name="nombre" maxlength="20" size="20" required>
+            
+            <br><br><label for="email">Email: </label>
+            <input type="email"  name="Email" required>
+            
+            <br><br><label>Curso: </label>
+            <br><select name="Curso">
+                <option>HTML </option>
+                <option>Python </option>
+                <option>CSS </option>
+                </select>
+            <br><br><label>Comentarios: </label>
+            <br><textarea name="Comentarios" rows="4" cols="40" maxlength="200" required></textarea>
+
+            <br><input type="submit" value="Enviar">
+        </fieldset>
+
+        
+    </form>
+    <br>Ya con esto podemos finalizar los formularios, ahora tras haber visto los tipos de formulario podremos observar como realizar los Iframes
+    <br><h2>¿Que es un Iframe?</h2>
+    <em>Es una Etiqueta HTML que nos permite incrustar contenido de una página web dentro de otra página web y esto lo podemos usar apartir del siguiente comando < iframe src="" > siendo asi que puedas introducir un video, una imagen o otra pagina web y esto se va modificando a gusto del consumidor. </em>
+    <br>Por Ejemplo:
+    <br><br><iframe src="https://vandal.elespanol.com"></iframe>
+    <br><h1>Div y Span</h1>
+    <br><h2>¿Que es Div?</h2>
+    <br>Es el contenedor genérico para el contenido. No tiene efecto en el contenido o en el diseño hasta que se le aplica un estilo de alguna manera usando css y su vez tambien se puede usar como estilo sin tener que poner un uso del estilo css (pero esto cada día mas en desuso) a partir del uso < div style "" >
+    para poder asi tener un poco de decoracion, por ejemplo:
+    <br><br>
+    <div style="background-color: aqua;">
+        Esto es el contenido del contenedor
+
+    </div>
+
+    <h2>¿Que es Span?</h2>
+    <p>Es un contenedor en línea,es decir, sirve para aplicar estilos al texto o agrupar elementos en linea y se usa a partir del comando < span >, por ejemplo: </p>
+    <span style="color: blueviolet;">Este es un estilo usado a partir de span</span>
+    <br><h1>¿Que son las Declaraciones DOCTYPE HTML?</h1>
+    <p>Las Declaraciones DOCTYPE es una instrucción requerida al navegador web sobre la versión HTML en la cual está escrita la página. Asegurandose asi que la página web sea analizada de la misma manera que seria otra pagina web diferente de otro usuario.</p>
+    <br><h2>Tipos de Declaraciones DOCTYPE</h2>
+    Existen tres tipos de Declaraciones siendo las siguientes:
+    <h2>Declaracion Estricta</h2>
+    <br>Esta declaracion es usada en páginas web que excluyen atributos y elementos que la W3C(Organización internacional que crea estándares y directrices) 
+    espera ir eliminando a medida que crezca la compatibilidad con CSS.
+    <br><h2>Declaracion Transicional</h2>
+    Esta declaracion es usada por página web que incluyan atributos y elementos que la W3C espera ir eliminando a medida que vaya creciendo la compatibilidad con el CSS
+    <br><h2>Declaracion conjunto de marcos</h2>
+    <br>Esta declaracion es usada por páginas web con marcos.
+    <br>vamos a ver lo que son las propiedades de estilo de css
+    <br><h1>¿Que es las propiedades de estilo de css</h1>
+    <p>son directivas que definen el estilo y la presentación visual de los elementos HTML, controlando aspectos como colores, fuentes, tamaños, fondos, márgenes y posicionamiento, permitiendo separar el contenido (HTML) del diseño (CSS) para crear páginas web atractivas y funcionales. </p>
+
+    <p style="font-family:Arial ;font-size:14px;font-weight:bolder">
+        Aqui podemos comprobar que andamos usando el estilo de css 
+    </p>
+    <br>Ahora por ultimo, vamos a aprender sobre preformateo 
+    <br><h1>¿Que es el preformateo?</h1>
+    <br>El texto en este elemento típicamente se muestra en una fuente fija, no proporcional, exactamente como es mostrado en el archivo. 
+    Siendo un ejemplo, el siguiente:
+    <br><pre>Aqui podemos ver que el siguiente
+        formato esta
+                    modificado 
+                al mismo estilo
+                    que mi
+                    codigo
+    </pre>
+    <br><a href="../5_mi_web/Primera Página.html" target="_blank">Volver a la Primera Pagina</a>
+    <br><br><a href="../5_mi_web/Segunda Página.html" target="_blank">Volver a la Segunda Pagina</a>
+
+
+    </body>
